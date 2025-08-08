@@ -1,0 +1,25 @@
+{
+  "name": "Java 17 + Maven (Spring Boot)",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "17"
+    },
+    "ghcr.io/devcontainers/features/maven:1": {
+      "version": "latest"
+    }
+  },
+  "forwardPorts": [
+    8080
+  ],
+  "postCreateCommand": "mvn -q -DskipTests package || true",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-boot-dev-pack",
+        "redhat.vscode-xml",
+        "vscjava.vscode-maven"
+      ]
+    }
+  }
+}
